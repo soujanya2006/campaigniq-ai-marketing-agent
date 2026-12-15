@@ -1,0 +1,38 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Dataset and generated outputs
+dataset/
+cache/
+traces/
+output.csv
+*.db
+*.sqlite
+*.sqlite3
+*.jsonl
+
+# Private submission files
+agent-trace/
+submission-stage/
+*.zip
+*.log
+log.txt
+
+# System files
+.DS_Store
+Thumbs.db
